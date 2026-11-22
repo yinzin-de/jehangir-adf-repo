@@ -44,7 +44,7 @@
 							{
 								"activity": "DB Ingestion",
 								"dependencyConditions": [
-									"Completed"
+									"Succeeded"
 								]
 							}
 						],
@@ -70,7 +70,7 @@
 							{
 								"activity": "Blob Ingestion",
 								"dependencyConditions": [
-									"Completed"
+									"Succeeded"
 								]
 							}
 						],
@@ -94,7 +94,7 @@
 							{
 								"activity": "HTTP Ingestion",
 								"dependencyConditions": [
-									"Completed"
+									"Succeeded"
 								]
 							}
 						],
@@ -118,7 +118,7 @@
 							{
 								"activity": "Bronze to Silver Processing",
 								"dependencyConditions": [
-									"Completed"
+									"Succeeded"
 								]
 							}
 						],
@@ -142,7 +142,7 @@
 							{
 								"activity": "Silver to Gold Processing",
 								"dependencyConditions": [
-									"Completed"
+									"Succeeded"
 								]
 							}
 						],
